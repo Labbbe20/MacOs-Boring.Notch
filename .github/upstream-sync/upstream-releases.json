@@ -4,20 +4,20 @@
     {
       "tag_name": "nightly",
       "name": "Latest Nightly",
-      "body": "Automated nightly build for dev. Commit: 8216343\n⚠️ This is an automated build of the latest development source. It may be unstable, crash unexpectedly, or otherwise misbehave. Use at your own risk!",
+      "body": "Automated nightly build for dev. Commit: cb387f4\n⚠️ This is an automated build of the latest development source. It may be unstable, crash unexpectedly, or otherwise misbehave. Use at your own risk!",
       "draft": false,
       "prerelease": true,
-      "created_at": "2026-12-21T03:17:47Z",
-      "updated_at": "2026-12-22T03:17:50Z",
+      "created_at": "2026-12-22T03:17:53Z",
+      "updated_at": "2026-12-23T03:19:25Z",
       "published_at": "2026-09-24T03:39:25Z",
       "assets": [
         {
-          "id": 919271395,
+          "id": 925471711,
           "name": "boringNotch-nightly.dmg",
-          "size": 10671396,
+          "size": 10671420,
           "content_type": "application/x-apple-diskimage",
-          "updated_at": "2026-12-22T03:17:50Z",
-          "digest": "sha256:ba515cb2a38665bf0e4af13e62ad0b36a3301df94fe6c49b9266bed82b320f12"
+          "updated_at": "2026-12-23T03:19:24Z",
+          "digest": "sha256:ee9e19286f0e540afedc123dae7bec24689826c5125a9db9062572bf013354ba"
         }
       ]
     },
